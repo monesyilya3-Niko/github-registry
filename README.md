@@ -2,7 +2,7 @@
 
 主人让装/存的 GitHub 仓库、项目、Skill 详细记录。分类整理，可搜索。每条都写明通俗用途：解决什么问题、主人能拿它做什么。
 
-总览：共 71 条 · 已装 23 · 仅记录 45 · 未装 1 · 已失效 2
+总览：共 72 条 · 已装 23 · 仅记录 46 · 未装 1 · 已失效 2
 
 搜索方法：GitHub 页面按 `Ctrl+F`，或本地运行 `python3 search.py 关键词`。空间版在 Muse「GitHub 仓库记录」（slug github-cang-ku-ji-lu），数据文件 `records.json`。
 
@@ -614,7 +614,7 @@
 | [wechat-minigame-publisher-skill](https://github.com/oscargzh/wechat-minigame-publisher-skill) | Cocos Creator 微信小游戏发布技能。做微信小游戏上架时用。 | 仅记录 | ★85 · 2026-10-29 · 无 |
 | [minigame-api-typings](https://github.com/wechat-miniprogram/minigame-api-typings) | 微信小游戏 API 的 TypeScript 类型定义：写代码时有提示、少报错。 | 仅记录 | ★166 · 2026-12-11 · MIT |
 
-## 其他（5 条）
+## 其他（6 条）
 
 | 名称 | 用途（通俗说明） | 状态 | 备注 |
 |---|---|---|---|
@@ -690,6 +690,8 @@
 | [wechat-minigame-publisher-skill](https://github.com/oscargzh/wechat-minigame-publisher-skill) | Cocos Creator 微信小游戏发布技能。做微信小游戏上架时用。 | 仅记录 | ★85 · 2026-10-29 · 无 |
 | [minigame-api-typings](https://github.com/wechat-miniprogram/minigame-api-typings) | 微信小游戏 API 的 TypeScript 类型定义：写代码时有提示、少报错。 | 仅记录 | ★166 · 2026-12-11 · MIT |
 
+| [RUN（海外移居手册）](https://github.com/BryceYuuu/RUN) | 海外移居手册：欧洲36国111条移民路线加13个主要移民地区，查各国签证、居留、入籍门槛和成本时翻它。 | 仅记录 | ★5288 · 2026-12-11 · CC BY-SA 4.0 |
+
 ## 记录规则
 
 - 主人发仓库链接：先核实介绍，主人确认后装，装完记入本表。
@@ -698,3 +700,35 @@
 - 每次新增同步更新本仓库、records.json 和空间记录。
 
 注：monesyilya3-Niko/novel-dissection-lab 已改名为 exoscribe（已记录，不重复）。
+- VoiceStudio debpalash/VoiceStudio 本地配音克隆646语言 Win: irm https://voicestudio.sh/install.ps1 | iex 待Cue装
+- Camoucat daijro/camoucat Camoufox隐身浏览器封装 2026-12-14装好v159.0-beta.47 实测需ignore_https_errors 过风控宣传未实测
+
+
+## 2026-12-19 skill名单同步（新增7条）
+
+| 名称 | 用途 | 状态 | 备注 |
+|---|---|---|---|
+| [ai-seo](https://github.com/coreyhaines31/marketingskills) | AI 搜索优化：让内容被 ChatGPT、Perplexity、AI Overviews 等 AI 答案引用和推荐。 | 已装 | 2026-12-19 skill名单同步 |
+| [find-skills](https://github.com/vercel-labs/skills) | 帮助发现和安装 agent skills。 | 已装 | 2026-12-19 skill名单同步 |
+| [pdf](https://github.com/anthropics/skills) | PDF 处理：提取文本表格、合并拆分、填表、加密解密、OCR。 | 已装 | 2026-12-19 skill名单同步 |
+| [research](https://github.com/mattpocock/skills) | 深度调研：对高可信一手来源核查问题，结论存 Markdown。 | 已装 | 2026-12-19 skill名单同步 |
+| [seo-audit](https://github.com/coreyhaines31/marketingskills) | SEO 审计诊断：流量下跌、页面不排名、技术 SEO 问题。 | 已装 | 2026-12-19 skill名单同步 |
+| [web-design-guidelines](https://github.com/vercel-labs/agent-skills) | 按 Web Interface Guidelines 审查 UI 代码。 | 已装 | 2026-12-19 skill名单同步 |
+| [writing-guidelines](https://github.com/vercel-labs/agent-skills) | 按 Writing Guidelines 审查文档/文案。 | 已装 | 2026-12-19 skill名单同步 |
+
+## 2026-12-19 全面检查同步（空间补入本地12条）
+
+| 名称 | 用途 | 状态 | 备注 |
+|---|---|---|---|
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | 开源本地 ElevenLabs 替代：克隆/设计声音、配音、做有声书，支持 646 种语言，免费、无账号、本地运行。视频配音、口播和有声内容时用它。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | Google 官方终端 AI Agent：在命令行里用 Gemini 读代码、改文件、跑任务，类似 Claude Code。怎么用：装好后在项目目录敲 gemini，用自然语言下指令（如「解释这个仓库」「修这个报错」）。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | 一张平面图变 60fps 2.5D 视差短片：Nano Banana 3 把图分层、补全被遮挡部分，镜头动起来有真实纵深、不变形。怎么用：装为 Antigravity Agent Skill 后，给一张图让 Agent 用它生成视差 reel。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) | 一张产品图/人像变 60fps 3D 空间文字动态海报：自动写卖点文案、真实纵深、不变形（基于 Nano Banana 3 分层 + HyperFrames）。怎么用：装为 Antigravity Agent Skill 后，给产品图让 Agent 生成动态海报。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [playbanana3](https://github.com/xikhar/playbanana3) | 把一张图和它的 Nano Banana 3 深度/法线/分层图变成可环绕旋转的 3D 场景。怎么用：备好原图及对应 maps 后载入，拖动就能从不同角度看这个场景。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 开源 WebGL2 Live2D 动画与本地面捕工作台（语核酱公益站）：在浏览器里让 Live2D 角色动起来、做面部捕捉。怎么用：打开工作台载入 Live2D 模型，开摄像头做面捕驱动角色。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 给 AI 的 UI/UX 设计智能技能：跨平台做专业级界面时提供版式、配色、组件规范。怎么用：装为 Agent Skill 后，做页面/空间前让 Agent 调用它定设计方案再写代码。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [banana-slides](https://github.com/Anionex/banana-slides) | AI 原生 PPT 生成：几分钟出一套幻灯片，可传模板图和素材智能解析。怎么用：输入一句话/大纲/每页描述生成 PPT，口头说改哪块就改哪块，最后导出可编辑 PPT 或视频。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana) | 把统计图表（图片/PDF 里的图）转成可编辑格式，改数据、改样式不用重画。怎么用：把图表文件喂给它，转换后在可编辑版本上直接改数字和排版。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [gflow-cli](https://github.com/ffroliva/gflow-cli) | Google Flow 的 MCP 服务器+命令行：在 Claude Code/Cursor/Codex/终端里直接用 Veo 3.1、Omni 生视频、Nano Banana 生图（文生视频/图生视频）。怎么用：装好并接上 MCP 后，在 Agent 里一句话下单生视频，不用开 Flow 网页。非 Google 官方项目。 | 仅记录 | 2026-12-19 全面检查同步 |
+| [Camoucat](https://github.com/daijro/camoucat) | Camoufox 隐身浏览器封装：用更像真人浏览器的指纹去打开网页、读内容，普通浏览器自动化容易被网站拦下时试它。 | 已装 | 2026-12-19 全面检查同步 |
+| [wifi-optimizer](https://github.com/zemul/wifi-optimizer) | 让 AI 排查和优化家里网络的中文开源 Skill：只读诊断 Wi-Fi 问题，定位信道、频宽等根因，给最小修复并前后复测。支持 Windows / Mac，零安装。 | 仅记录 | 2026-12-19 全面检查同步 |
